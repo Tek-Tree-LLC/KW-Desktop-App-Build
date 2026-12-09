@@ -1,0 +1,8 @@
+version: 2.6.1
+files:
+  - url: https://github.com/Tek-Tree-LLC/KW-Desktop-App-Build/releases/download/v2.6.1/KultWorks-Setup-2.6.1-main.exe
+    sha512: I1EflF0uHTBZuG51VojekmTCZk6ipQazQUZdNqK/v5apYinifR1VmEiQSfaKCuEJ2KJEWVO+7Ni6mFE6EE8itA==
+    size: 120821768
+path: https://github.com/Tek-Tree-LLC/KW-Desktop-App-Build/releases/download/v2.6.1/KultWorks-Setup-2.6.1-main.exe
+sha512: I1EflF0uHTBZuG51VojekmTCZk6ipQazQUZdNqK/v5apYinifR1VmEiQSfaKCuEJ2KJEWVO+7Ni6mFE6EE8itA==
+releaseDate: '2026-12-09T11:22:19.845Z'

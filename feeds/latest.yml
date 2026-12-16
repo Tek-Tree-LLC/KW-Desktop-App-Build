@@ -1,8 +1,8 @@
-version: 2.6.3
+version: 2.6.4
 files:
-  - url: https://github.com/Tek-Tree-LLC/KW-Desktop-App-Build/releases/download/v2.6.3/KultWorks-Setup-2.6.3-main.exe
-    sha512: w/5nSXxhmPH5blZsPVkgP+akgFa26cK9gJjgowAZLbfTKNMnqXZLfE/+RkUu9EfjKwnk4Koqkni3vIXN8AQ+7A==
-    size: 120760736
-path: https://github.com/Tek-Tree-LLC/KW-Desktop-App-Build/releases/download/v2.6.3/KultWorks-Setup-2.6.3-main.exe
-sha512: w/5nSXxhmPH5blZsPVkgP+akgFa26cK9gJjgowAZLbfTKNMnqXZLfE/+RkUu9EfjKwnk4Koqkni3vIXN8AQ+7A==
-releaseDate: '2026-12-09T12:05:54.490Z'
+  - url: https://github.com/Tek-Tree-LLC/KW-Desktop-App-Build/releases/download/v2.6.4/KultWorks-Setup-2.6.4-main.exe
+    sha512: Kxe27PX0TIoU7kmTXnpzO6DuWEGyOP6SBq+irKcraIkt14n0GxKbGe9cXjNS1gvIXZuXZU85HOQqkYI/o1S8vg==
+    size: 120761045
+path: https://github.com/Tek-Tree-LLC/KW-Desktop-App-Build/releases/download/v2.6.4/KultWorks-Setup-2.6.4-main.exe
+sha512: Kxe27PX0TIoU7kmTXnpzO6DuWEGyOP6SBq+irKcraIkt14n0GxKbGe9cXjNS1gvIXZuXZU85HOQqkYI/o1S8vg==
+releaseDate: '2026-12-16T08:25:20.395Z'
